@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #ffeef8 0%, #ffd1dc 50%, #e55ed3 100%);
+    min-height: 100vh;
+    padding: 20px;
+
+} 
+
+h1{
+    text-align: center;
+    background: linear-gradient(45deg, #c71585, #ffd700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+.container{
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(168, 55, 124, 0.3);
+    outline: none;
+    
+}
+
+textarea{
+    width: 100%;
+    padding: 20px;
+    border: 3px solid #ffb6c1;
+    border-radius: 20px;
+    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    resize: vertical;
+    line-height: 1.6;
+    outline: none;
+    
+}
+
+   textarea:focus{
+  outline: none;
+  box-shadow: 0 0 0 0 !important;
+  border-color: #ff69b4;
+}
+
+button{
+    background: linear-gradient(45deg, #ff69b4 , #171401);
+    color: white;
+    border: none;
+    padding: 15px, 40px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(255, 105, 180, 0.4);
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+#historico{
+    background: rgba(255, 248, 232, 0.8);
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid #ffd700;
+}
+
+#historico h3{
+    color: #c71585;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.entrada{
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 15px;
+    border-left: 5px solid #ff69b4;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+}
+
+.entrada button {
+    background: #ff4757 !important;
+    color: white !important;
+    border: none !important;
+    padding: 5px 8px !important;     /* 👈 MENOR */
+    border-radius: 50% !important;
+    cursor: pointer !important;
+    font-size: 14px !important;      /* 👈 TEXTO MENOR */
+    width: 30px !important;          /* 👈 LARGURA FIXA */
+    height: 30px !important;         /* 👈 ALTURA FIXA */
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+#btnExportar{
+    background: linear-gradient(45deg, #4a90e2, #357abd);
+    margin-top: 10px;
+}
